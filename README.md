@@ -8,4 +8,6 @@ Hawaiian checkers. Jump to capture, and the last player able to move wins.
 
 Traditionally played on a stone board with black basalt and white coral pebbles.
 
+- Themes: use the 🎨 Theme picker (bottom-right) — Original, Pirate, Vice Sunset, Vessel Ops, Kualoa, or Plain; your choice is remembered.
+
 Live: https://sabertoothlyon.github.io/konane/
