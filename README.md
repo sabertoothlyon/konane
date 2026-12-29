@@ -1,5 +1,6 @@
-![Kōnane](https://raw.githubusercontent.com/sabertoothlyon/portfolio/master/images/konane.jpg)
 # Kōnane
+
+![Kōnane](https://raw.githubusercontent.com/sabertoothlyon/portfolio/master/images/konane.jpg)
 
 Hawaiian checkers. Jump to capture, and the last player able to move wins.
 
